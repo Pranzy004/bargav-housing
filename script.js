@@ -181,3 +181,21 @@ document.querySelectorAll(
     });
 
 });
+// ================= MOBILE MENU =================
+
+const mobileMenuBtn = document.querySelector(".mobile-menu-btn");
+const mobileNav = document.querySelector(".navbar nav");
+
+if (mobileMenuBtn && mobileNav) {
+
+    mobileMenuBtn.addEventListener("click", () => {
+        mobileNav.classList.toggle("mobile-open");
+    });
+
+    mobileNav.querySelectorAll("a").forEach((link) => {
+        link.addEventListener("click", () => {
+            mobileNav.classList.remove("mobile-open");
+        });
+    });
+
+}
